@@ -19,13 +19,6 @@ cut-out per candidate, with the candidate at the centre pixel. Any size works (t
 63×63 and 31×31). Off-chip pixels may be NaN. Each stamp's sky and noise are estimated
 from its own outer ring, so no pre-scaling is needed.
 
-## Quick start
-
-    from artifact_flags import is_dipole, is_spike
-
-    dipole = is_dipole(diff)   # diff: (N, L, L) difference stamps  -> (N,) bool
-    spike  = is_spike(ref)     # ref:  (N, L, L) reference stamps   -> (N,) bool
-
 ## Dipole functions (difference stamps)
 
 | Function | Arguments | Returns |
